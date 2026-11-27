@@ -1,12 +1,12 @@
 *This project has been created as part of the 42 curriculum by amaghchi.*
 
 # Libft
-<p align="center">
   <a href="https://github.com/alaemaghchich/libft-42-1337" target="_blank">
     <img width="150" height="150" alt="libfte" src="https://github.com/user-attachments/assets/0894142d-440e-4a24-84f3-a5fa13ef7937" />
   </a>
-</p>
-<img width="1403" height="685" alt="image" src="https://github.com/user-attachments/assets/ba5a620f-6f04-4cbe-811e-e93cc4406390" />
+<br>
+<img width="226" height="341" alt="image" src="https://github.com/user-attachments/assets/c1b65b14-e45e-4a98-be59-f9053fca4b92" />
+
 
 ## Description
 
